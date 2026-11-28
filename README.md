@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nova Studio
 
-## Getting Started
+A single-page website for **NOVA Studio**, an independent creative design studio. The site presents the studio's services, a selection of concept work, and a contact form, in a responsive layout built with Next.js and plain CSS.
 
-First, run the development server:
+Built as part of the **Weboin internship**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Tech Stack
+
+- **Next.js** (App Router): framework and routing
+- **React**: UI components
+- **TypeScript** (TSX): typed components
+- **CSS**: plain CSS with one stylesheet per component, plus `globals.css` for the reset and base styles
+- **lucide-react**: icon set (arrows, menu, service icons)
+- **Google Fonts**: Space Grotesk (headings) and DM Sans (body text)
+
+## Project Structure
+
+```
+app/          Next.js app files (layout, page, globals.css)
+components/   Navbar, Hero, Services, Portfolio, Contact, Footer
+              (each with its own .css file)
+public/       Static assets
+  images/     Portfolio cover images (see below)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup Instructions
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- A current LTS version of [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
 
-## Learn More
+### Installation
 
-To learn more about Next.js, take a look at the following resources:
+1. Clone the repository and open the project folder:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+   ```bash
+   git clone https://github.com/PRITHIBA-G/nova-studio.git
+   cd nova-studio
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Install dependencies:
 
-## Deploy on Vercel
+   ```bash
+   npm install
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. Make sure the portfolio images exist in `public/images/`:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   - `adlync.jpg`
+   - `tecron.jpg`
+   - `debongo.jpg`
+   - `finora.jpg`
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Production build
+
+```bash
+npm run build
+npm start
+```
+
+## Features
+
+- Fully responsive layout with breakpoints for tablet and mobile
+- Mobile navigation menu that opens and closes with a toggle button and closes after a link is tapped
+- Smooth scrolling between sections using anchor links
+- Services section with four service cards and hover effects
+- Portfolio grid: 3 cards per row on desktop, 2 on tablet, 1 on mobile
+- Contact form with required-field validation and a success message
+- Hero artwork built entirely with CSS (grid, orb, ring and block shapes) with a floating orb animation
+- Accessible labels on icon-only links and the mobile menu button
+
+## Assumptions and Notes
+
+- **The contact form is a front-end demo.** Submitting it only shows a confirmation message. No data is sent or stored. To make it functional, connect it to an email service or an API route.
+- **The portfolio projects are concept work.** Adlync Media, Tecron, Debongo and Finora are independent concept projects, and the site states that they are not affiliated with real brands.
+- **Fonts** (Space Grotesk and DM Sans) are assumed to be loaded in `app/layout.tsx`, for example with `next/font` or a Google Fonts link. Without them, the browser falls back to `sans-serif`.
+- **Portfolio images** are referenced from `public/images/` and must be present for the cover images to display.
+- **The design is single-page.** All navigation links point to section anchors (`#services`, `#work`, `#contact`) rather than separate routes.
+- **Global CSS is shared across components.** For example, the `.eyebrow` and `.logo` classes are defined in one stylesheet and reused in others, so all component stylesheets need to be imported.
+
+## License
+
+All rights reserved. © 2026 NOVA Studio.
+
+## Author
+
+[PRITHIBA-G](https://github.com/PRITHIBA-G)
