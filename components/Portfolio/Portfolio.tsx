@@ -83,11 +83,6 @@ export default function Portfolio() {
           ))}
         </div>
 
-        <p className="portfolio-disclaimer">
-          Independent concept projects created for portfolio demonstration.
-          Not affiliated with real brands.
-        </p>
-
       </div>
     </section>
   );
