@@ -50,9 +50,7 @@ export default function Hero() {
         <div className="hero-sticker">NOVA®<br />CREATIVE STUDIO</div>
       </div>
 
-      <a href="#services" className="scroll-link">
-        <ArrowDown size={16} /> SCROLL TO EXPLORE
-      </a>
+    
     </section>
   );
 }
