@@ -29,7 +29,9 @@
   font-weight: 700;
   letter-spacing: 1px;
 }
-
+.services-section .eyebrow {
+  color: #292235;
+}
 .service-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
