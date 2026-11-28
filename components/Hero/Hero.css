@@ -131,7 +131,7 @@
   right: 25px;
   display: flex;
   justify-content: space-between;
-  color: #F4F1EA;
+  color: #D5A85C;
   font-size: 10px;
   letter-spacing: 1.5px;
   z-index: 3;
@@ -167,19 +167,6 @@
   transform: rotate(8deg);
   z-index: 4;
 }
-
-.scroll-link {
-  position: absolute;
-  bottom: 22px;
-  left: 8%;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #C7C0CF;
-  font-size: 10px;
-  letter-spacing: 1.5px;
-}
-
 @keyframes heroFloat {
   0%, 100% {
     transform: translateY(0);
