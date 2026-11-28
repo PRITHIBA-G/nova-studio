@@ -131,7 +131,7 @@
   right: 25px;
   display: flex;
   justify-content: space-between;
-  color: #D5A85C;
+  color: #F4F1EA;
   font-size: 10px;
   letter-spacing: 1.5px;
   z-index: 3;
@@ -141,7 +141,7 @@
   position: absolute;
   left: 25px;
   bottom: 25px;
-  color: #F4F1EA;
+  color: #D5A85C;
   font-family: "Space Grotesk", sans-serif;
   font-size: 24px;
   font-weight: 700;
