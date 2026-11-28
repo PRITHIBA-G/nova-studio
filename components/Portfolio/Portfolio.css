@@ -1,0 +1,261 @@
+.portfolio-section {
+  width: 100%;
+  padding: 75px 8%;
+  background: #292235;
+  overflow: hidden;
+}
+.portfolio-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.portfolio-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.portfolio-heading h2 {
+  color: #F4F1EA;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(35px, 5vw, 58px);
+  letter-spacing: -3px;
+  line-height: 1.1;
+}
+
+.portfolio-intro {
+  max-width: 350px;
+  color: #ebf3f5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.project-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 25px;
+}
+.project-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.project-thumbnail {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  padding: 0;
+  background: transparent;
+  border: 1px solid #71818A;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.project-cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.project-thumbnail.project-cover {
+  display: block;
+}
+.project-cover-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-cover-image {
+  transform: scale(1.05);
+}
+
+.project-info {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 3px 10px;
+}
+
+.project-info > div {
+  min-width: 0;
+}
+
+.project-service {
+  display: block;
+  color: #D5A85C;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.project-info h3 {
+  color: #F4F1EA;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.project-info p {
+  color: #D0D7D9;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.project-arrow {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #8A9AA1;
+  border-radius: 50%;
+  color: #F4F1EA;
+  transition: 0.3s;
+}
+
+.project-arrow:hover {
+  background: #43B3A5;
+  color: #292235;
+  border-color: #43B3A5;
+  transform: rotate(45deg);
+}
+
+.portfolio-disclaimer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #596B76;
+  color: #C0C9CC;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .portfolio-section {
+    padding: 65px 6%;
+  }
+
+  .portfolio-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .project-grid {
+    gap: 25px 18px;
+  }
+
+  .project-info h3 {
+    font-size: 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .portfolio-section {
+    padding: 55px 6%;
+  }
+
+  .portfolio-heading h2 {
+    font-size: 38px;
+    letter-spacing: -2px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .project-thumbnail {
+    aspect-ratio: 3 / 2;
+  }
+  .project-info {
+    padding-top: 14px;
+  }
+  .project-info h3 {
+    font-size: 17px;
+  }
+  .project-info p {
+    font-size: 12px;
+  }
+  .project-arrow {
+    width: 36px;
+    height: 36px;
+  }
+}
+/* Desktop - 3 cards per row */
+.project-grid {
+  width: 94%;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 22px;
+}
+
+/* Image size and white spacing */
+.project-thumbnail {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  padding: 7px;
+  background: #F4F1EA;
+  border-radius: 9px;
+}
+.project-cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Tablet - 2 cards */
+@media (max-width: 900px) {
+  .project-grid {
+    width: 96%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile - 1 card */
+@media (max-width: 600px) {
+  .project-grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Center the last card when it appears alone */
+.project-card:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+/* Tablet */
+@media (max-width: 900px) {
+  .project-card:last-child:nth-child(2n + 1) {
+    grid-column: 1 / -1;
+    width: calc((100% - 18px) / 2);
+    justify-self: center;
+  }
+}
+/* Mobile */
+@media (max-width: 600px) {
+  .project-card:last-child {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
