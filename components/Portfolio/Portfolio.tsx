@@ -2,13 +2,7 @@
 import { ArrowUpRight } from "lucide-react";
 
 const projects = [
-  {
-    title: "Adlync Media",
-    service: "DIGITAL MARKETING",
-    description: "Brand growth and digital marketing campaign.",
-    image: "/images/adlync.jpg",
-    alt: "Adlync Media marketing campaign cover",
-  },
+ 
   {
     title: "Tecron",
     service: "BRAND IDENTITY",
