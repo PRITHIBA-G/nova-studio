@@ -132,16 +132,6 @@
   border-color: #43B3A5;
   transform: rotate(45deg);
 }
-
-.portfolio-disclaimer {
-  margin-top: 30px;
-  padding-top: 20px;
-  border-top: 1px solid #596B76;
-  color: #C0C9CC;
-  font-size: 11px;
-  line-height: 1.6;
-}
-
 /* Tablet */
 
 @media (max-width: 900px) {
