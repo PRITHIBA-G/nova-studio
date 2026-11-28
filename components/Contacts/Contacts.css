@@ -74,19 +74,17 @@
   padding: 14px 25px;
   border: none;
   border-radius: 30px;
-  background: #43B3A5;
-  color: #201B29;
+  background: #292235;
+  color: #F4F1EA;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s;
 }
-
 .contact-form button:hover {
   background: #D5A85C;
-  transform: translateY(-3px);
+  color: #292235;
 }
-
 /* Right - Contact information */
 .contact-info {
   display: flex;
